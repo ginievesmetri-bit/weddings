@@ -1,0 +1,3279 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+   <!-- Required meta tags -->
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+
+		 <!-- esto le da el formato -->
+ <!-- Bootstrap CSS -->
+   <link rel="stylesheet" href="/shared/HTML-Template-Library/HTML Mayab/01 - Content Templates/../_assets/thirdpartylib/bootstrap-4.3.1/css/bootstrap.min.css">
+   <!-- Font Awesome CSS -->
+   <link rel="stylesheet" href="/shared/HTML-Template-Library/HTML Mayab/01 - Content Templates/../_assets/thirdpartylib/fontawesome-free-5.9.0-web/css/all.min.css">
+   <!-- Template CSS -->
+   <link rel="stylesheet" href="/shared/HTML-Template-Library/HTML Mayab/01 - Content Templates/../_assets/css/styles.min.css">
+   <link rel="stylesheet" href="/shared/HTML-Template-Library/HTML Mayab/01 - Content Templates/../_assets/css/custom.css">
+
+			 <!-- esto le da el formato -->
+
+<style>
+div.ex1 {
+  width: 1381px;
+  margin: auto;
+  border: 0;
+}
+
+div.ex2 {
+  max-width: 1385px;
+  margin: auto;
+  border: 0;
+}
+</style>
+<style>
+.footer {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  background-color: #FF5900;
+  color: white;
+  text-align: left;
+  padding-top: 20px;
+  font-family:  "Lato", Lato, Lato;
+}
+</style>
+<style>
+
+/* Style the body */
+body {
+  font-family: Lato;
+  margin: 0;
+}
+
+/* Header/Logo Title */
+.header {
+  padding: 60px;
+  text-align: left;
+  background: #FF5900;
+  color: white;
+  font-size: 30px;
+}
+
+/* Page Content */
+.content {padding:0px;}
+</style>
+<!-----------------------------------------------------------------------Declaración del acordion -->
+<style>
+
+.accordion {
+  background-color: #FF5900;
+  color: #FFFFFF;
+  cursor: pointer;
+  padding: 18px;
+  width: 100%;
+  border: none;
+  text-align: center;
+  outline: none;
+  font-size: 45px;
+  transition: 0.4s;
+  font-family: "Sharslab", sharp slab, sharp slap;
+}
+
+.active, .accordion:hover {
+  background-color: #9267DC;
+}
+
+
+.accordion:after {
+  content: '\002B';
+  color: #FFFFFF;
+  font-weight: bold;
+  float: right;
+  margin-left: 55px;
+}
+
+.active:after {
+  content: "\2212";
+}
+
+.panel {
+  padding: 0 18px;
+  background-color: white;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+  font-family: "Lato", Lato, Lato;
+}
+
+.card-body {
+
+  background-color: white;
+
+}
+
+</style>
+<!-- Para las columnas de Texto Inicio-->
+<style>
+.newspaper {
+  column-count: 2;
+  font-family:  "Lato", Lato, Lato;
+  color: #282726;
+  text-align: left;
+  font-size: 29px;
+	padding-left: 40px;
+	padding-right: 40px;
+	padding-top: 50px;
+	padding-bottom: 50px;
+
+}
+</style>
+<!-- Para las columnas de Texto FIN-->
+<!-- Para los cuadrados de Texto Inicio-->
+<style>
+table, th, td {
+  border:0;
+  font-family:  "Lato", Lato, Lato;
+  color: #282726;
+  text-align: center;
+  font-size: 29px;
+  padding-left: 3px;
+  padding-right:3px;
+  padding-top: 0px;
+  padding-bottom: 0px;
+}
+</style>
+<!-- Para los cuadrados de Texto Inicio-->
+<!-- Para los cuadrados de Texto Inicio-->
+
+<!-- El set para los textos INICIO-->
+<style>
+body, h1 {
+  font-family:  "Lato", Lato, Lato;
+  color: #FF5900;
+  text-align: center;
+  font-size: 42px;
+}
+</style>
+<style>
+body, h2{
+  font-family:  "Lato", Lato, Lato;
+  color: #282726;
+  text-align: left;
+  font-size: 29px;
+}
+</style>
+<style>
+body, h3{
+  font-family:  "Lato", Lato, Lato;
+  color: #282726;
+  text-align: center;
+  font-size: 35px;
+}
+</style>
+<style>
+body, h4{
+  font-family:  "Lato", Lato, Lato;
+  color: #FFFFFF;
+  text-align: center;
+  font-size: 52px;
+}
+</style>
+<style>
+body, h5{
+  font-family:  "Lato", Lato, Lato;
+  color: #282726;
+  text-align: center;
+  font-size: 29px;
+}
+</style>
+<!-- Para poner los divisores de las columnas INICIO-->
+<style>
+body {
+  font-family:  "Lato", Lato, Lato;
+}
+
+/* Dashed border */
+hr.dashed {
+  border-top: 3px dashed #bbb;
+}
+
+/* Dotted border */
+hr.dotted {
+  border-top: 3px dotted #FFFFFF;
+}
+
+/* Solid border */
+hr.solid {
+  border-top: 1px solid #FF5900;
+}
+
+/* Rounded border */
+hr.rounded {
+  border-top: 3px solid #bbb;
+  border-radius: 5px;
+}
+</style>
+<!-- Para poner los divisores de las columnas FIN-->
+<style>
+.square {
+  height: 160px;
+  width:1381px;
+  height: none;
+  background-color: #FF5900;
+	padding-top: 1px;
+	padding-bottom: 20px;
+}
+</style>
+<style>
+#rcorners1 {
+  border-radius: 25px;
+  background: #FF5900;
+  padding: 20px;
+  width: 700px;
+  height: 150px;
+}
+
+</style>
+<!-- el set para los textos FIN-->
+
+<link rel="stylesheet" href="https://s.brightspace.com/lib/fonts/0.6.1/fonts.css"></head><body><div class="ex2">
+<div class="header"><img src="https://images.chamaileon.io/638e1e386b9225584e735cb2/638e1e386b922508cc735cb4/1670267124176_Planeaci%C3%B3n%20didactica%20logo.png" alt="Anahuac Mayab Logo" width="400" height="154"><img align="right" src="https://images.chamaileon.io/638e1e386b9225584e735cb2/638e1e386b922508cc735cb4/1670259215121_Anahuac%20mayab.png" width="150" height="150"></div>
+<p></p>
+<h1>Información general</h1>
+<p></p>
+<hr class="rounded">
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th>Georgina Nieves Metri</th>
+<th>Logística integral de eventos</th>
+</tr>
+<tr>
+<td><hr class="solid"></td>
+<td><hr class="solid"></td>
+</tr>
+<tr>
+<td>Nombre del docente</td>
+<td>Nombre de la asignatura</td>
+</tr>
+</tbody>
+</table>
+<!-- Trabajar la información de los alumnos--><hr class="rounded"><!-- <p><b> Criterios de evaluación y objetivo</b></p>--></div>
+<!--                                    parte naranjita-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 60%;"><!-- Trabajar la información de los alumnos-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 70%;">
+<h1>Resultado de aprendizaje</h1>
+</th>
+</tr>
+<tr>
+<td>
+<p>El alumno organiza, planifica y desarrolla la logística para eventos masivos; genera planes y programas para eventos masivos empleando técnicas de organización de eventos para el sector del entretenimiento; y genera proyectos de consultoría y asesoría en producción, empleando herramientas de relaciones públicas y protocolo.</p>
+</td>
+</tr>
+<tr>
+<td>
+<h1>Criterios de evaluación</h1>
+</td>
+</tr>
+<tr>
+<td>
+<ul>
+<li><span style="color: #bb5df9;">30 % - Primer parcial. </span>Examen escrito</li>
+<li><span style="color: #fa7d00;">30 % - Segundo parcial.</span> Examen escrito</li>
+<li><span style="color: #bb5df9;">40% - Ordinario.</span> Examen escrito</li>
+</ul>
+<p><span style="font-size: 20px;"><em>Primer y segundo parcial se componen de examen y actividades en Brightspace.</em></span></p>
+</td>
+</tr>
+</tbody>
+</table>
+</th>
+<th><img src="https://images.chamaileon.io/638e1e386b9225584e735cb2/638e1e386b922508cc735cb4/1670265052975_Persona%204.png" width="250" height="251"></th>
+</tr>
+</tbody>
+</table>
+<!-- voll-->
+<div class="container-fluid">
+<div class="row">
+<div class="col-12 banner-img"></div>
+<div class="col-sm-12 offset-sm-0">
+<div class="accordion">
+<div class="card" style="border-radius: 2px;">
+<div class="card-header">
+<h2 class="card-title"><span style="color: #ff5900; font-family: Lato;">Perfil del alumno</span></h2>
+</div>
+<div class="collapse">
+<div class="card-body"><!-- inicio pegado -->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/638e1e386b9225584e735cb2/638e1e386b922508cc735cb4/1670263521680_Persona%203.png" width="250" height="251"></td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Carrera</b></th>
+</tr>
+<tr>
+<td>Asignatura del Minor en Producción de Eventos, abierto a todas las licenciaturas de la universidad</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<hr class="solid">
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/638e1e386b9225584e735cb2/638e1e386b922508cc735cb4/1670263589865_Persona%202.png" width="250" height="251"></td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Competencias por desarrollar del alumno</b></th>
+</tr>
+<tr>
+<td>Planeación y coordinación logística de eventos masivos; integración y dirección de equipos de trabajo por comités; aplicación de criterios de sostenibilidad y protocolo; elaboración de presupuestos y planes comerciales para eventos.</td>
+</tr>
+<tr>
+<th><b>Número total de sesiones por curso</b></th>
+</tr>
+<tr>
+<td>32</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<hr class="solid">
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/638e1e386b9225584e735cb2/638e1e386b922508cc735cb4/1670263806459_Persona%201.png" width="250" height="251"></td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Fecha de inicio</b></th>
+</tr>
+<tr>
+<td>11 de agosto de 2026</td>
+</tr>
+<tr>
+<th><b>Fecha de fin</b></th>
+</tr>
+<tr>
+<td>26 de noviembre de 2026</td>
+</tr>
+<tr>
+<th><b>Número de alumnos</b></th>
+</tr>
+<tr>
+<td>39</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- final pegado --></div>
+</div>
+</div>
+<div class="card" style="border-radius: 2px;">
+<div class="card-header">
+<h2 class="card-title"><span style="color: #ff5900; font-family: Lato;">Mis aspectos por evaluar&nbsp;</span></h2>
+</div>
+<div class="collapse">
+<div class="card-body"><!-- inicio pegado 2 -->
+<h1>Primer Parcial</h1>
+<!-- Tabla para los aspectos a evaluar Primer parcial Inicio-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/638e1e386b9225584e735cb2/638e1e386b922508cc735cb4/1670263806459_Persona%201.png" width="250" height="251"></td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Aspectos por evaluar</b></th>
+</tr>
+<tr>
+<td>Entregables y tareas (resolución de casos y ejercicios prácticos):10% · Examen escrito: 20%</td>
+</tr>
+<tr>
+<th><b>Sesiones a evaluar</b></th>
+</tr>
+<tr>
+<td>1 a 11 (11 de agosto al 15 de septiembre). Unidades 1 y 2.</td>
+</tr>
+<tr>
+<th><b>Porcentaje</b></th>
+</tr>
+<tr>
+<td>30%</td>
+</tr>
+<tr>
+<th><b>Instrumento de evaluación</b></th>
+</tr>
+<tr>
+<td>Examen escrito</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Fecha de aplicación</b></th>
+</tr>
+<tr>
+<td>Martes 15 de septiembre de 2026</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Tabla para los aspectos a evaluar Primer parcial Fin--><hr class="solid">
+<h1>Segundo Parcial</h1>
+<!-- Tabla para los aspectos a evaluar Segundo parcial Inicio-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/638e1e386b9225584e735cb2/638e1e386b922508cc735cb4/1670263806459_Persona%201.png" width="250" height="251"></td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Aspectos por evaluar</b></th>
+</tr>
+<tr>
+<td>Entregables y tareas (resolución de casos y ejercicios prácticos):10% · Examen escrito: 20%</td>
+</tr>
+<tr>
+<th><b>Sesiones a evaluar</b></th>
+</tr>
+<tr>
+<td>12 a 26 (17 de septiembre al 5 de noviembre). Unidades 3, 4, 5 y 6.</td>
+</tr>
+<tr>
+<th><b>Porcentaje</b></th>
+</tr>
+<tr>
+<td>30%</td>
+</tr>
+<tr>
+<th><b>Instrumento de evaluación</b></th>
+</tr>
+<tr>
+<td>Examen escrito</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Fecha de aplicación</b></th>
+</tr>
+<tr>
+<td>Martes 10 de noviembre de 2026</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Tabla para los aspectos a evaluar Segundo parcial Fin--><hr class="solid">
+<h1>Ordinario</h1>
+<!-- Tabla para los aspectos a evaluar Ordinario parcial Inicio-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/638e1e386b9225584e735cb2/638e1e386b922508cc735cb4/1670263806459_Persona%201.png" width="250" height="251"></td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Aspectos por evaluar</b></th>
+</tr>
+<tr>
+<td>Examen escrito integral de las ocho unidades</td>
+</tr>
+<tr>
+<th><b>Sesiones a evaluar</b></th>
+</tr>
+<tr>
+<td>1 a la 32</td>
+</tr>
+<tr>
+<th><b>Porcentaje</b></th>
+</tr>
+<tr>
+<td>40%</td>
+</tr>
+<tr>
+<th><b>Instrumento de evaluación</b></th>
+</tr>
+<tr>
+<td>Examen escrito</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Fecha de aplicación</b></th>
+</tr>
+<tr>
+<td>Martes 1 de diciembre de 2026</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- final pegado 2 --></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- aqui se ve el acordion como el boton que puso selene -->
+<div class="accordion">
+<div class="card" style="border-radius: 2px;">
+<div class="card-header">
+<h2 class="card-title"><span style="color: #ff5900; font-family: Lato;">Mis sesiones</span></h2>
+</div>
+<div class="collapse">
+<div class="card-body"><!-- inicio pegado 3 -->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/63d93a50df4b32068b651d83/63d93a50df4b3276a9651d85/1675189573446_A.png" width="100" height="100">
+<p></p>
+<h1>Sesión 1</h1>
+<p></p>
+</td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Fecha</b></th>
+</tr>
+<tr>
+<td>Martes 11 de agosto de 2026</td>
+</tr>
+<tr>
+<th><b>Tema</b></th>
+</tr>
+<tr>
+<td>1. Taxonomía de eventos</td>
+</tr>
+<tr>
+<th><b>Subtema</b></th>
+</tr>
+<tr>
+<td>1.1 Tipos de eventos</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Resultado de aprendizaje de la sesión</b></th>
+</tr>
+<tr>
+<td>Reconoce el alcance de la asignatura y relaciona su experiencia previa con los conceptos básicos de organización de eventos.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Competencias por desarrollar del alumno</b></th>
+</tr>
+<tr>
+<td>Clasifica eventos y define su naturaleza para tomar decisiones de organización.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Estrategias de enseñanza/ Planteamientos didácticos</b></th>
+</tr>
+<tr>
+<td>Encuadre del curso y presentación dialogada.</td>
+</tr>
+<tr>
+<th><b>Actividades de aprendizaje y productos a obtener(ADA)</b></th>
+</tr>
+<tr>
+<td>Presentación de la docente y de los alumnos: cada uno expone qué le gusta de los eventos y qué evento recuerda, para vincular esas experiencias con los conceptos del curso. Sin producto entregable.</td>
+</tr>
+<tr>
+<th><b>Herramientas de apoyo a utilizar</b></th>
+</tr>
+<tr>
+<td>Presentación interactiva en Canvas, Genially, proyector, pizarrón y Brightspace.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Evaluación del aprendizaje</b></th>
+</tr>
+<tr>
+<td>No aplica ponderación. Observación del desempeño y la participación en clase.</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<hr class="solid"><!-- Tabla para la sesión 1 Fin--><!-- Tabla para la sesión 2 Inicio-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/63d93a50df4b32068b651d83/63d93a50df4b3276a9651d85/1675189573446_A.png" width="100" height="100">
+<p></p>
+<h1>Sesión 2</h1>
+<p></p>
+</td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Fecha</b></th>
+</tr>
+<tr>
+<td>Jueves 13 de agosto de 2026</td>
+</tr>
+<tr>
+<th><b>Tema</b></th>
+</tr>
+<tr>
+<td>1. Taxonomía de eventos</td>
+</tr>
+<tr>
+<th><b>Subtema</b></th>
+</tr>
+<tr>
+<td>1.1 Tipos de eventos<br>1.2 Definición de los diferentes tipos de eventos</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Resultado de aprendizaje de la sesión</b></th>
+</tr>
+<tr>
+<td>Clasifica un evento conforme a los criterios de financiación, territorio, número de asistentes y ámbito.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Competencias por desarrollar del alumno</b></th>
+</tr>
+<tr>
+<td>Clasifica eventos y define su naturaleza para tomar decisiones de organización.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Estrategias de enseñanza/ Planteamientos didácticos</b></th>
+</tr>
+<tr>
+<td>Casos aplicados&nbsp; y trabajo en equipo</td>
+</tr>
+<tr>
+<th><b>Actividades de aprendizaje y productos a obtener(ADA)</b></th>
+</tr>
+<tr>
+<td>ADA 1. Diagnóstico exprés: por equipos de tres, clasificación de un caso real en los cuatro criterios, justificación de los criterios difíciles, respuesta a los tres puntos imprescindibles y una consecuencia logística derivada. Entrega individual en Brightspace.</td>
+</tr>
+<tr>
+<th><b>Herramientas de apoyo a utilizar</b></th>
+</tr>
+<tr>
+<td>Presentación en Genially, casos particulares, tiempos específico, pantalla y Brightspace.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Evaluación del aprendizaje</b></th>
+</tr>
+<tr>
+<td>Evaluación de producto: ADA 1, con criterios a considerar señalados en las instrucciones. Integra el rubro de entregables y tareas del parcial (10%).</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<hr class="solid"><!-- Tabla para la sesión 2 Fin--><!-- Tabla para la sesión 3 Inicio-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/63d93a50df4b32068b651d83/63d93a50df4b3276a9651d85/1675189573446_A.png" width="100" height="100">
+<p></p>
+<h1>Sesión 3</h1>
+<p></p>
+</td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Fecha</b></th>
+</tr>
+<tr>
+<td>Martes 18 de agosto de 2026</td>
+</tr>
+<tr>
+<th><b>Tema</b></th>
+</tr>
+<tr>
+<td>1. Taxonomía de eventos</td>
+</tr>
+<tr>
+<th><b>Subtema</b></th>
+</tr>
+<tr>
+<td>1.2 Definición de los diferentes tipos de eventos</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Resultado de aprendizaje de la sesión</b></th>
+</tr>
+<tr>
+<td>Distingue los formatos de evento y aplica los tres puntos imprescindibles como condiciones previas a cualquier planeación.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Competencias por desarrollar del alumno</b></th>
+</tr>
+<tr>
+<td>Clasifica eventos y define su naturaleza para tomar decisiones de organización.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Estrategias de enseñanza/ Planteamientos didácticos</b></th>
+</tr>
+<tr>
+<td>Exposición dialogada con resolución de ejemplos en clase</td>
+</tr>
+<tr>
+<th><b>Actividades de aprendizaje y productos a obtener(ADA)</b></th>
+</tr>
+<tr>
+<td>Repaso de la clasificación con casos comentados y desarrollo de los tres puntos imprescindibles: tipo de evento, público al que se dirige y objetivo por lograr. Ejercicio oral en parejas sobre identificación del público real. Sin producto entregable.</td>
+</tr>
+<tr>
+<th><b>Herramientas de apoyo a utilizar</b></th>
+</tr>
+<tr>
+<td>Presentación interactiva en Genially, proyector, pizarrón y Brightspace.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Evaluación del aprendizaje</b></th>
+</tr>
+<tr>
+<td>No aplica ponderación. Observación del desempeño y la participación en clase.</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<hr class="solid"><!-- Tabla para la sesión 3 Fin--><!-- Tabla para la sesión 4 Inicio-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/63d93a50df4b32068b651d83/63d93a50df4b3276a9651d85/1675189573446_A.png" width="100" height="100">
+<p></p>
+<h1>Sesión 4</h1>
+<p></p>
+</td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Fecha</b></th>
+</tr>
+<tr>
+<td>Jueves 20 de agosto de 2026</td>
+</tr>
+<tr>
+<th><b>Tema</b></th>
+</tr>
+<tr>
+<td>1. Taxonomía de eventos</td>
+</tr>
+<tr>
+<th><b>Subtema</b></th>
+</tr>
+<tr>
+<td>1.3 Comités y comisiones organizadores</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Resultado de aprendizaje de la sesión</b></th>
+</tr>
+<tr>
+<td>Identifica los comités y comisiones que requiere un evento y ubica sus tareas en las fases de preevento, evento y postevento.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Competencias por desarrollar del alumno</b></th>
+</tr>
+<tr>
+<td>Integra y dirige equipos de trabajo por comités para la producción de un evento.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Estrategias de enseñanza/ Planteamientos didácticos</b></th>
+</tr>
+<tr>
+<td>Aprendizaje a base de problemas en modalidad independiente</td>
+</tr>
+<tr>
+<th><b>Actividades de aprendizaje y productos a obtener(ADA)</b></th>
+</tr>
+<tr>
+<td>Lectura de Montedeoca López (2024), capítulo 3, apartados 5 y 6, pp. 160-177, y resolución del caso Congreso Estudiantil de Comunicación: propuesta de comités con responsabilidades, ubicación de tareas por fase, puntos de coordinación entre comités y listado de comprobaciones para el día del evento. Entrega individual en Brightspace.</td>
+</tr>
+<tr>
+<th><b>Herramientas de apoyo a utilizar</b></th>
+</tr>
+<tr>
+<td>Brightspace, eLibro (Biblioteca Anáhuac Mayab) y documento de instrucciones del caso.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Evaluación del aprendizaje</b></th>
+</tr>
+<tr>
+<td>Evaluación de producto: ADA 2, con criterios a considerar señalados en las instrucciones. Integra el rubro de entregables y tareas del parcial (10%).</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<hr class="solid"><!-- Tabla para la sesión 4 Fin--><!-- Tabla para la sesión 5 Inicio-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/63d93a50df4b32068b651d83/63d93a50df4b3276a9651d85/1675189573446_A.png" width="100" height="100">
+<p></p>
+<h1>Sesión 5</h1>
+<p></p>
+</td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Fecha</b></th>
+</tr>
+<tr>
+<td>Martes 25 de agosto de 2026</td>
+</tr>
+<tr>
+<th><b>Tema</b></th>
+</tr>
+<tr>
+<td>1. Taxonomía de eventos</td>
+</tr>
+<tr>
+<th><b>Subtema</b></th>
+</tr>
+<tr>
+<td>1.4 Estructura de logística de eventos</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Resultado de aprendizaje de la sesión</b></th>
+</tr>
+<tr>
+<td>Estructura la organización de un evento por comités y distingue las fases de preevento, evento y postevento.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Competencias por desarrollar del alumno</b></th>
+</tr>
+<tr>
+<td>Integra y dirige equipos de trabajo por comités para la producción de un evento.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Estrategias de enseñanza/ Planteamientos didácticos</b></th>
+</tr>
+<tr>
+<td>Experiencias estructuradas y corrección en clase</td>
+</tr>
+<tr>
+<th><b>Actividades de aprendizaje y productos a obtener(ADA)</b></th>
+</tr>
+<tr>
+<td>ADA 3. Elaboración del organigrama del evento y del minuto a minuto, con hora, actividad, responsable y comité a cargo. Entrega en Brightspace.</td>
+</tr>
+<tr>
+<th><b>Herramientas de apoyo a utilizar</b></th>
+</tr>
+<tr>
+<td>Presentación en Genially, plantillas de trabajo, hoja de cálculo y Brightspace.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Evaluación del aprendizaje</b></th>
+</tr>
+<tr>
+<td>Evaluación de producto: ADA 3, con criterios a considerar señalados en las instrucciones. Integra el rubro de entregables y tareas del parcial (10%).</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<hr class="solid"><!-- Tabla para la sesión 5 Fin--><!-- Tabla para la sesión 6 Inicio-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/63d93a50df4b32068b651d83/63d93a50df4b3276a9651d85/1675189573446_A.png" width="100" height="100">
+<p></p>
+<h1>Sesión 6</h1>
+<p></p>
+</td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Fecha</b></th>
+</tr>
+<tr>
+<td>Jueves 27 de agosto de 2026</td>
+</tr>
+<tr>
+<th><b>Tema</b></th>
+</tr>
+<tr>
+<td>2. Coordinación logística de un evento</td>
+</tr>
+<tr>
+<th><b>Subtema</b></th>
+</tr>
+<tr>
+<td>2.1 Alcances y responsabilidades<br>2.2 Hospitalidad</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Resultado de aprendizaje de la sesión</b></th>
+</tr>
+<tr>
+<td>Delimita alcances y responsabilidades por área y diseña el esquema de hospitalidad del evento.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Competencias por desarrollar del alumno</b></th>
+</tr>
+<tr>
+<td>Coordina las áreas operativas de un evento conforme a su clasificación y aforo.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Estrategias de enseñanza/ Planteamientos didácticos</b></th>
+</tr>
+<tr>
+<td>Taller</td>
+</tr>
+<tr>
+<th><b>Actividades de aprendizaje y productos a obtener(ADA)</b></th>
+</tr>
+<tr>
+<td>ADA 4. Matriz de responsabilidades por comité: quién ejecuta, quién aprueba y quién debe ser informado, aplicada a un caso asignado.</td>
+</tr>
+<tr>
+<th><b>Herramientas de apoyo a utilizar</b></th>
+</tr>
+<tr>
+<td>Presentación en Genially, plantillas de trabajo, hoja de cálculo y Brightspace.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Evaluación del aprendizaje</b></th>
+</tr>
+<tr>
+<td>Evaluación de producto: ADA 4, con criterios a considerar señalados en las instrucciones. Integra el rubro de entregables y tareas del parcial (10%).</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<hr class="solid"><!-- Tabla para la sesión 6 Fin--><!-- Tabla para la sesión 7 Inicio-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/63d93a50df4b32068b651d83/63d93a50df4b3276a9651d85/1675189573446_A.png" width="100" height="100">
+<p></p>
+<h1>Sesión 7</h1>
+<p></p>
+</td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Fecha</b></th>
+</tr>
+<tr>
+<td>Martes 1 de septiembre de 2026</td>
+</tr>
+<tr>
+<th><b>Tema</b></th>
+</tr>
+<tr>
+<td>2. Coordinación logística de un evento</td>
+</tr>
+<tr>
+<th><b>Subtema</b></th>
+</tr>
+<tr>
+<td>2.3 Alimentos y bebidas<br>2.4 Registro</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Resultado de aprendizaje de la sesión</b></th>
+</tr>
+<tr>
+<td>Dimensiona el servicio de alimentos y bebidas y diseña el flujo de registro conforme al aforo previsto.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Competencias por desarrollar del alumno</b></th>
+</tr>
+<tr>
+<td>Coordina las áreas operativas de un evento conforme a su clasificación y aforo.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Estrategias de enseñanza/ Planteamientos didácticos</b></th>
+</tr>
+<tr>
+<td>Aprendizaje a base de problemas.</td>
+</tr>
+<tr>
+<th><b>Actividades de aprendizaje y productos a obtener(ADA)</b></th>
+</tr>
+<tr>
+<td>ADA 5. Plan de alimentos y bebidas y diagrama de flujo de registro y acreditación para el caso asignado.</td>
+</tr>
+<tr>
+<th><b>Herramientas de apoyo a utilizar</b></th>
+</tr>
+<tr>
+<td>Presentación en Genially, plantillas de trabajo, hoja de cálculo y Brightspace.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Evaluación del aprendizaje</b></th>
+</tr>
+<tr>
+<td>Evaluación de producto: ADA 5, con criterios a considerar señalados en las instrucciones. Integra el rubro de entregables y tareas del parcial (10%).</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<hr class="solid"><!-- Tabla para la sesión 7 Fin-->
+<!-- Tabla para la sesión 8 Inicio-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/63d93a50df4b32068b651d83/63d93a50df4b3276a9651d85/1675189573446_A.png" width="100" height="100">
+<p></p>
+<h1>Sesión 8</h1>
+<p></p>
+</td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Fecha</b></th>
+</tr>
+<tr>
+<td>Jueves 3 de septiembre de 2026</td>
+</tr>
+<tr>
+<th><b>Tema</b></th>
+</tr>
+<tr>
+<td>2. Coordinación logística de un evento</td>
+</tr>
+<tr>
+<th><b>Subtema</b></th>
+</tr>
+<tr>
+<td>2.5 Voluntarios y staff<br>2.6 Seguridad y accesos</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Resultado de aprendizaje de la sesión</b></th>
+</tr>
+<tr>
+<td>Estructura el equipo operativo del evento y define los controles de seguridad y acceso.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Competencias por desarrollar del alumno</b></th>
+</tr>
+<tr>
+<td>Coordina las áreas operativas de un evento conforme a su clasificación y aforo.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Estrategias de enseñanza/ Planteamientos didácticos</b></th>
+</tr>
+<tr>
+<td>Trabajo cooperativo o en equipo</td>
+</tr>
+<tr>
+<th><b>Actividades de aprendizaje y productos a obtener(ADA)</b></th>
+</tr>
+<tr>
+<td>Ejercicio en clase, sin ponderación: plan de staff con turnos y relevos y esquema de control de accesos con acreditaciones, resuelto y comentado en el aula.</td>
+</tr>
+<tr>
+<th><b>Herramientas de apoyo a utilizar</b></th>
+</tr>
+<tr>
+<td>Presentación en Genially, plantillas de trabajo, hoja de cálculo y Brightspace.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Evaluación del aprendizaje</b></th>
+</tr>
+<tr>
+<td>No aplica ponderación. Observación del desempeño y la participación en clase.</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Tabla para la sesión 8 Fin-->
+<hr class="solid">
+<!-- Tabla para la sesión 9 Inicio-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/63d93a50df4b32068b651d83/63d93a50df4b3276a9651d85/1675189573446_A.png" width="100" height="100">
+<p></p>
+<h1>Sesión 9</h1>
+<p></p>
+</td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Fecha</b></th>
+</tr>
+<tr>
+<td>Martes 8 de septiembre de 2026</td>
+</tr>
+<tr>
+<th><b>Tema</b></th>
+</tr>
+<tr>
+<td>2. Coordinación logística de un evento</td>
+</tr>
+<tr>
+<th><b>Subtema</b></th>
+</tr>
+<tr>
+<td>2.7 Protección civil</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Resultado de aprendizaje de la sesión</b></th>
+</tr>
+<tr>
+<td>Reconoce los requisitos de protección civil que corresponden al aforo y al tipo de evento.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Competencias por desarrollar del alumno</b></th>
+</tr>
+<tr>
+<td>Coordina las áreas operativas de un evento conforme a su clasificación y aforo.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Estrategias de enseñanza/ Planteamientos didácticos</b></th>
+</tr>
+<tr>
+<td>Exposición dialogada y análisis de casos</td>
+</tr>
+<tr>
+<th><b>Actividades de aprendizaje y productos a obtener(ADA)</b></th>
+</tr>
+<tr>
+<td>Análisis de requisitos por aforo: umbrales de evento masivo, salidas de emergencia, personal de seguridad, atención médica y plan de contingencia. Se proyecta el tráiler del documental de Netflix sobre Fyre Festival (2017) y se analiza en grupo qué requisitos de protección civil, hospedaje y alimentos se omitieron y cómo esa omisión provocó la cancelación del evento. Sin producto entregable.</td>
+</tr>
+<tr>
+<th><b>Herramientas de apoyo a utilizar</b></th>
+</tr>
+<tr>
+<td>Presentación en Genially, proyector, pizarrón, Brightspace y tráiler del documental de Netflix sobre Fyre Festival: <a href="https://www.youtube.com/watch?v=DTZDqS_67YY" target="_blank">youtube.com/watch?v=DTZDqS_67YY</a></td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Evaluación del aprendizaje</b></th>
+</tr>
+<tr>
+<td>No aplica ponderación. Observación del desempeño y la participación en clase.</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Tabla para la sesión 9 Fin-->
+<hr class="solid">
+<!-- Tabla para la sesión 10 Inicio-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/63d93a50df4b32068b651d83/63d93a50df4b3276a9651d85/1675189573446_A.png" width="100" height="100">
+<p></p>
+<h1>Sesión 10</h1>
+<p></p>
+</td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Fecha</b></th>
+</tr>
+<tr>
+<td>Jueves 10 de septiembre de 2026</td>
+</tr>
+<tr>
+<th><b>Tema</b></th>
+</tr>
+<tr>
+<td>2. Coordinación logística de un evento</td>
+</tr>
+<tr>
+<th><b>Subtema</b></th>
+</tr>
+<tr>
+<td>2.8 Traslados y movimientos<br>2.9 Hospedaje</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Resultado de aprendizaje de la sesión</b></th>
+</tr>
+<tr>
+<td>Planea los traslados, movimientos y hospedaje de participantes conforme al territorio del evento.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Competencias por desarrollar del alumno</b></th>
+</tr>
+<tr>
+<td>Coordina las áreas operativas de un evento conforme a su clasificación y aforo.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Estrategias de enseñanza/ Planteamientos didácticos</b></th>
+</tr>
+<tr>
+<td>Aprendizaje a base de problemas</td>
+</tr>
+<tr>
+<th><b>Actividades de aprendizaje y productos a obtener(ADA)</b></th>
+</tr>
+<tr>
+<td>ADA 6. Checklist de protección civil conforme al aforo y plan de traslados y hospedaje del caso asignado, con responsables por comité.</td>
+</tr>
+<tr>
+<th><b>Herramientas de apoyo a utilizar</b></th>
+</tr>
+<tr>
+<td>Presentación en Genially, plantillas de trabajo, hoja de cálculo y Brightspace.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Evaluación del aprendizaje</b></th>
+</tr>
+<tr>
+<td>Evaluación de producto: ADA 6, con criterios a considerar señalados en las instrucciones. Integra el rubro de entregables y tareas del parcial (10%).</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Tabla para la sesión 10 Fin-->
+<hr class="solid">
+<!-- Tabla para la sesión 11 Inicio-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/63d93a50df4b32068b651d83/63d93a50df4b3276a9651d85/1675189573446_A.png" width="100" height="100">
+<p></p>
+<h1>Sesión 11</h1>
+<p></p>
+</td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Fecha</b></th>
+</tr>
+<tr>
+<td>Martes 15 de septiembre de 2026</td>
+</tr>
+<tr>
+<th><b>Tema</b></th>
+</tr>
+<tr>
+<td>Evaluación del primer parcial</td>
+</tr>
+<tr>
+<th><b>Subtema</b></th>
+</tr>
+<tr>
+<td>Unidades 1 y 2</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Resultado de aprendizaje de la sesión</b></th>
+</tr>
+<tr>
+<td>Demuestra el dominio de la clasificación de eventos y de la coordinación logística de sus áreas operativas.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Competencias por desarrollar del alumno</b></th>
+</tr>
+<tr>
+<td>Coordina las áreas operativas de un evento conforme a su clasificación y aforo.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Estrategias de enseñanza/ Planteamientos didácticos</b></th>
+</tr>
+<tr>
+<td>Examen escrito</td>
+</tr>
+<tr>
+<th><b>Actividades de aprendizaje y productos a obtener(ADA)</b></th>
+</tr>
+<tr>
+<td>Aplicación del examen escrito del primer parcial.</td>
+</tr>
+<tr>
+<th><b>Herramientas de apoyo a utilizar</b></th>
+</tr>
+<tr>
+<td>Examen en Brightspace.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Evaluación del aprendizaje</b></th>
+</tr>
+<tr>
+<td>Examen escrito: 20% de la calificación final. Con el rubro de entregables y tareas (10%) integra el 30% del primer parcial.</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Tabla para la sesión 11 Fin-->
+<hr class="solid">
+<!-- Tabla para la sesión 12 Inicio-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/63d93a50df4b32068b651d83/63d93a50df4b3276a9651d85/1675189573446_A.png" width="100" height="100">
+<p></p>
+<h1>Sesión 12</h1>
+<p></p>
+</td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Fecha</b></th>
+</tr>
+<tr>
+<td>Jueves 17 de septiembre de 2026</td>
+</tr>
+<tr>
+<th><b>Tema</b></th>
+</tr>
+<tr>
+<td>3. La logística verde</td>
+</tr>
+<tr>
+<th><b>Subtema</b></th>
+</tr>
+<tr>
+<td>3.1 Orígenes y descripción<br>3.2 Objetivos</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Resultado de aprendizaje de la sesión</b></th>
+</tr>
+<tr>
+<td>Explica el origen y los objetivos de la logística verde aplicada a la organización de eventos.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Competencias por desarrollar del alumno</b></th>
+</tr>
+<tr>
+<td>Incorpora criterios de sostenibilidad a la operación de un evento.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Estrategias de enseñanza/ Planteamientos didácticos</b></th>
+</tr>
+<tr>
+<td>Exposición dialogada y análisis de lecturas</td>
+</tr>
+<tr>
+<th><b>Actividades de aprendizaje y productos a obtener(ADA)</b></th>
+</tr>
+<tr>
+<td>Revisión del concepto y discusión de casos de eventos con impacto ambiental documentado, con apoyo del caso Flow Sustentable (Regalado Sabatés, 2022), propuesta de venue sustentable para eventos masivos disponible en Biblioteca Anáhuac. Sin producto entregable.</td>
+</tr>
+<tr>
+<th><b>Herramientas de apoyo a utilizar</b></th>
+</tr>
+<tr>
+<td>Presentación en Genially, proyector, Brightspace y caso Flow Sustentable en Biblioteca Anáhuac: <a href="https://anahuac.primo.exlibrisgroup.com/permalink/52ANAHUAC_INST/1jkboud/alma993927626805016" target="_blank">consultar en Biblioteca Anáhuac</a></td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Evaluación del aprendizaje</b></th>
+</tr>
+<tr>
+<td>No aplica ponderación. Observación del desempeño y la participación en clase.</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Tabla para la sesión 12 Fin-->
+<hr class="solid">
+<!-- Tabla para la sesión 13 Inicio-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/63d93a50df4b32068b651d83/63d93a50df4b3276a9651d85/1675189573446_A.png" width="100" height="100">
+<p></p>
+<h1>Sesión 13</h1>
+<p></p>
+</td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Fecha</b></th>
+</tr>
+<tr>
+<td>Martes 22 de septiembre de 2026</td>
+</tr>
+<tr>
+<th><b>Tema</b></th>
+</tr>
+<tr>
+<td>3. La logística verde</td>
+</tr>
+<tr>
+<th><b>Subtema</b></th>
+</tr>
+<tr>
+<td>3.3 Beneficios y aportaciones en la organización de eventos</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Resultado de aprendizaje de la sesión</b></th>
+</tr>
+<tr>
+<td>Argumenta los beneficios operativos y reputacionales de incorporar logística verde a un evento.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Competencias por desarrollar del alumno</b></th>
+</tr>
+<tr>
+<td>Incorpora criterios de sostenibilidad a la operación de un evento.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Estrategias de enseñanza/ Planteamientos didácticos</b></th>
+</tr>
+<tr>
+<td>Taller</td>
+</tr>
+<tr>
+<th><b>Actividades de aprendizaje y productos a obtener(ADA)</b></th>
+</tr>
+<tr>
+<td>Diagnóstico en clase del impacto ambiental de un evento: residuos, consumos energéticos, traslados y proveeduría. Trabajo preparatorio de la ADA 7.</td>
+</tr>
+<tr>
+<th><b>Herramientas de apoyo a utilizar</b></th>
+</tr>
+<tr>
+<td>Presentación en Genially, plantillas de trabajo, hoja de cálculo y Brightspace.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Evaluación del aprendizaje</b></th>
+</tr>
+<tr>
+<td>No aplica ponderación. Observación del desempeño y la participación en clase.</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Tabla para la sesión 13 Fin-->
+<hr class="solid">
+<!-- Tabla para la sesión 14 Inicio-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/63d93a50df4b32068b651d83/63d93a50df4b3276a9651d85/1675189573446_A.png" width="100" height="100">
+<p></p>
+<h1>Sesión 14</h1>
+<p></p>
+</td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Fecha</b></th>
+</tr>
+<tr>
+<td>Jueves 24 de septiembre de 2026</td>
+</tr>
+<tr>
+<th><b>Tema</b></th>
+</tr>
+<tr>
+<td>3. La logística verde</td>
+</tr>
+<tr>
+<th><b>Subtema</b></th>
+</tr>
+<tr>
+<td>3.4 Políticas de logística verde</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Resultado de aprendizaje de la sesión</b></th>
+</tr>
+<tr>
+<td>Formula políticas de logística verde con indicadores de cumplimiento para un evento concreto.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Competencias por desarrollar del alumno</b></th>
+</tr>
+<tr>
+<td>Incorpora criterios de sostenibilidad a la operación de un evento.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Estrategias de enseñanza/ Planteamientos didácticos</b></th>
+</tr>
+<tr>
+<td>Trabajo cooperativo o en equipo</td>
+</tr>
+<tr>
+<th><b>Actividades de aprendizaje y productos a obtener(ADA)</b></th>
+</tr>
+<tr>
+<td>ADA 7. Política de logística verde para el evento del caso integrador, con acciones por comité e indicadores verificables de cumplimiento.</td>
+</tr>
+<tr>
+<th><b>Herramientas de apoyo a utilizar</b></th>
+</tr>
+<tr>
+<td>Presentación en Genially, plantillas de trabajo, hoja de cálculo y Brightspace.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Evaluación del aprendizaje</b></th>
+</tr>
+<tr>
+<td>Evaluación de producto: ADA 7, con criterios a considerar señalados en las instrucciones. Integra el rubro de entregables y tareas del parcial (10%).</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Tabla para la sesión 14 Fin-->
+<hr class="solid">
+<!-- Tabla para la sesión 15 Inicio-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/63d93a50df4b32068b651d83/63d93a50df4b3276a9651d85/1675189573446_A.png" width="100" height="100">
+<p></p>
+<h1>Sesión 15</h1>
+<p></p>
+</td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Fecha</b></th>
+</tr>
+<tr>
+<td>Martes 29 de septiembre de 2026</td>
+</tr>
+<tr>
+<th><b>Tema</b></th>
+</tr>
+<tr>
+<td>4. Protocolo</td>
+</tr>
+<tr>
+<th><b>Subtema</b></th>
+</tr>
+<tr>
+<td>4.1 Concepto y orígenes</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Resultado de aprendizaje de la sesión</b></th>
+</tr>
+<tr>
+<td>Explica el concepto y el origen del protocolo y su función en la organización de eventos.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Competencias por desarrollar del alumno</b></th>
+</tr>
+<tr>
+<td>Aplica normas de protocolo y relaciones públicas en eventos institucionales y corporativos.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Estrategias de enseñanza/ Planteamientos didácticos</b></th>
+</tr>
+<tr>
+<td>Exposición dialogada</td>
+</tr>
+<tr>
+<th><b>Actividades de aprendizaje y productos a obtener(ADA)</b></th>
+</tr>
+<tr>
+<td>Revisión del concepto de protocolo, precedencias y símbolos, con ejemplos de eventos institucionales y apoyo de Urreta Okeranza (2021), Gestión de protocolo, disponible en Biblioteca Anáhuac. Sin producto entregable.</td>
+</tr>
+<tr>
+<th><b>Herramientas de apoyo a utilizar</b></th>
+</tr>
+<tr>
+<td>Presentación en Genially, proyector, Brightspace y Urreta Okeranza (2021), Gestión de protocolo: <a href="https://anahuac.primo.exlibrisgroup.com/permalink/52ANAHUAC_INST/1jkboud/alma993923036705016" target="_blank">consultar en Biblioteca Anáhuac</a></td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Evaluación del aprendizaje</b></th>
+</tr>
+<tr>
+<td>No aplica ponderación. Observación del desempeño y la participación en clase.</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Tabla para la sesión 15 Fin-->
+<hr class="solid">
+<!-- Tabla para la sesión 16 Inicio-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/63d93a50df4b32068b651d83/63d93a50df4b3276a9651d85/1675189573446_A.png" width="100" height="100">
+<p></p>
+<h1>Sesión 16</h1>
+<p></p>
+</td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Fecha</b></th>
+</tr>
+<tr>
+<td>Jueves 1 de octubre de 2026</td>
+</tr>
+<tr>
+<th><b>Tema</b></th>
+</tr>
+<tr>
+<td>4. Protocolo</td>
+</tr>
+<tr>
+<th><b>Subtema</b></th>
+</tr>
+<tr>
+<td>4.2 Criterios de aplicación de las normas de protocolo</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Resultado de aprendizaje de la sesión</b></th>
+</tr>
+<tr>
+<td>Aplica los criterios de precedencia en la disposición de autoridades e invitados.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Competencias por desarrollar del alumno</b></th>
+</tr>
+<tr>
+<td>Aplica normas de protocolo y relaciones públicas en eventos institucionales y corporativos.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Estrategias de enseñanza/ Planteamientos didácticos</b></th>
+</tr>
+<tr>
+<td>Experiencias estructuradas</td>
+</tr>
+<tr>
+<th><b>Actividades de aprendizaje y productos a obtener(ADA)</b></th>
+</tr>
+<tr>
+<td>ADA 8. Ejercicio práctico de orden de precedencias y armado de presídium para una ceremonia, con justificación de cada ubicación.</td>
+</tr>
+<tr>
+<th><b>Herramientas de apoyo a utilizar</b></th>
+</tr>
+<tr>
+<td>Presentación en Genially, plantillas de trabajo, hoja de cálculo y Brightspace.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Evaluación del aprendizaje</b></th>
+</tr>
+<tr>
+<td>Evaluación de producto: ADA 8, con criterios a considerar señalados en las instrucciones. Integra el rubro de entregables y tareas del parcial (10%).</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Tabla para la sesión 16 Fin-->
+<hr class="solid">
+<!-- Tabla para la sesión 17 Inicio-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/63d93a50df4b32068b651d83/63d93a50df4b3276a9651d85/1675189573446_A.png" width="100" height="100">
+<p></p>
+<h1>Sesión 17</h1>
+<p></p>
+</td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Fecha</b></th>
+</tr>
+<tr>
+<td>Martes 6 de octubre de 2026</td>
+</tr>
+<tr>
+<th><b>Tema</b></th>
+</tr>
+<tr>
+<td>4. Protocolo</td>
+</tr>
+<tr>
+<th><b>Subtema</b></th>
+</tr>
+<tr>
+<td>4.3 Protocolo y relaciones públicas en la organización de eventos corporativos</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Resultado de aprendizaje de la sesión</b></th>
+</tr>
+<tr>
+<td>Relaciona el protocolo con las relaciones públicas en el diseño de eventos corporativos.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Competencias por desarrollar del alumno</b></th>
+</tr>
+<tr>
+<td>Aplica normas de protocolo y relaciones públicas en eventos institucionales y corporativos.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Estrategias de enseñanza/ Planteamientos didácticos</b></th>
+</tr>
+<tr>
+<td>Exposición dialogada y resolución de casos</td>
+</tr>
+<tr>
+<th><b>Actividades de aprendizaje y productos a obtener(ADA)</b></th>
+</tr>
+<tr>
+<td>Análisis de casos de eventos corporativos: atención a medios, vocería y manejo de invitados especiales. Sin producto entregable.</td>
+</tr>
+<tr>
+<th><b>Herramientas de apoyo a utilizar</b></th>
+</tr>
+<tr>
+<td>Presentación interactiva en Genially, proyector, pizarrón y Brightspace.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Evaluación del aprendizaje</b></th>
+</tr>
+<tr>
+<td>No aplica ponderación. Observación del desempeño y la participación en clase.</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Tabla para la sesión 17 Fin-->
+<hr class="solid">
+<!-- Tabla para la sesión 18 Inicio-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/63d93a50df4b32068b651d83/63d93a50df4b3276a9651d85/1675189573446_A.png" width="100" height="100">
+<p></p>
+<h1>Sesión 18</h1>
+<p></p>
+</td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Fecha</b></th>
+</tr>
+<tr>
+<td>Jueves 8 de octubre de 2026</td>
+</tr>
+<tr>
+<th><b>Tema</b></th>
+</tr>
+<tr>
+<td>4. Protocolo</td>
+</tr>
+<tr>
+<th><b>Subtema</b></th>
+</tr>
+<tr>
+<td>4.3 Protocolo y relaciones públicas en la organización de eventos corporativos</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Resultado de aprendizaje de la sesión</b></th>
+</tr>
+<tr>
+<td>Elabora el guion protocolario de una ceremonia corporativa.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Competencias por desarrollar del alumno</b></th>
+</tr>
+<tr>
+<td>Aplica normas de protocolo y relaciones públicas en eventos institucionales y corporativos.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Estrategias de enseñanza/ Planteamientos didácticos</b></th>
+</tr>
+<tr>
+<td>Taller</td>
+</tr>
+<tr>
+<th><b>Actividades de aprendizaje y productos a obtener(ADA)</b></th>
+</tr>
+<tr>
+<td>ADA 9. Guion protocolario de una ceremonia corporativa con tiempos, honores, orden de intervenciones y participación de medios.</td>
+</tr>
+<tr>
+<th><b>Herramientas de apoyo a utilizar</b></th>
+</tr>
+<tr>
+<td>Presentación en Genially, plantillas de trabajo, hoja de cálculo y Brightspace.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Evaluación del aprendizaje</b></th>
+</tr>
+<tr>
+<td>Evaluación de producto: ADA 9, con criterios a considerar señalados en las instrucciones. Integra el rubro de entregables y tareas del parcial (10%).</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Tabla para la sesión 18 Fin-->
+<hr class="solid">
+<!-- Tabla para la sesión 19 Inicio-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/63d93a50df4b32068b651d83/63d93a50df4b3276a9651d85/1675189573446_A.png" width="100" height="100">
+<p></p>
+<h1>Sesión 19</h1>
+<p></p>
+</td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Fecha</b></th>
+</tr>
+<tr>
+<td>Martes 13 de octubre de 2026</td>
+</tr>
+<tr>
+<th><b>Tema</b></th>
+</tr>
+<tr>
+<td>5. Planeación de un evento masivo</td>
+</tr>
+<tr>
+<th><b>Subtema</b></th>
+</tr>
+<tr>
+<td>5.1 Fase de planeación</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Resultado de aprendizaje de la sesión</b></th>
+</tr>
+<tr>
+<td>Desarrolla la fase de planeación de un evento masivo.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Competencias por desarrollar del alumno</b></th>
+</tr>
+<tr>
+<td>Planifica y desarrolla la logística de un evento masivo en todas sus fases.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Estrategias de enseñanza/ Planteamientos didácticos</b></th>
+</tr>
+<tr>
+<td>Aprendizaje a base de problemas</td>
+</tr>
+<tr>
+<th><b>Actividades de aprendizaje y productos a obtener(ADA)</b></th>
+</tr>
+<tr>
+<td>Definición de objetivos, alcance, sede y calendario del evento del caso integrador. Trabajo en equipo en clase.</td>
+</tr>
+<tr>
+<th><b>Herramientas de apoyo a utilizar</b></th>
+</tr>
+<tr>
+<td>Presentación en Genially, plantillas de trabajo, hoja de cálculo y Brightspace.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Evaluación del aprendizaje</b></th>
+</tr>
+<tr>
+<td>No aplica ponderación. Observación del desempeño y la participación en clase.</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Tabla para la sesión 19 Fin-->
+<hr class="solid">
+<!-- Tabla para la sesión 20 Inicio-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/63d93a50df4b32068b651d83/63d93a50df4b3276a9651d85/1675189573446_A.png" width="100" height="100">
+<p></p>
+<h1>Sesión 20</h1>
+<p></p>
+</td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Fecha</b></th>
+</tr>
+<tr>
+<td>Jueves 15 de octubre de 2026</td>
+</tr>
+<tr>
+<th><b>Tema</b></th>
+</tr>
+<tr>
+<td>5. Planeación de un evento masivo</td>
+</tr>
+<tr>
+<th><b>Subtema</b></th>
+</tr>
+<tr>
+<td>5.2 Fase de ejecución</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Resultado de aprendizaje de la sesión</b></th>
+</tr>
+<tr>
+<td>Desarrolla la fase de ejecución de un evento masivo.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Competencias por desarrollar del alumno</b></th>
+</tr>
+<tr>
+<td>Planifica y desarrolla la logística de un evento masivo en todas sus fases.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Estrategias de enseñanza/ Planteamientos didácticos</b></th>
+</tr>
+<tr>
+<td>Aprendizaje a base de problemas</td>
+</tr>
+<tr>
+<th><b>Actividades de aprendizaje y productos a obtener(ADA)</b></th>
+</tr>
+<tr>
+<td>Definición de responsables, proveedores y calendario de contratación. Sesión sujeta a la programación del U Challenge; de no impartirse, el contenido se integra a la sesión siguiente.</td>
+</tr>
+<tr>
+<th><b>Herramientas de apoyo a utilizar</b></th>
+</tr>
+<tr>
+<td>Presentación en Genially, plantillas de trabajo, hoja de cálculo y Brightspace.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Evaluación del aprendizaje</b></th>
+</tr>
+<tr>
+<td>No aplica ponderación. Observación del desempeño y la participación en clase.</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Tabla para la sesión 20 Fin-->
+<hr class="solid">
+<!-- Tabla para la sesión 21 Inicio-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/63d93a50df4b32068b651d83/63d93a50df4b3276a9651d85/1675189573446_A.png" width="100" height="100">
+<p></p>
+<h1>Sesión 21</h1>
+<p></p>
+</td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Fecha</b></th>
+</tr>
+<tr>
+<td>Martes 20 de octubre de 2026</td>
+</tr>
+<tr>
+<th><b>Tema</b></th>
+</tr>
+<tr>
+<td>5. Planeación de un evento masivo</td>
+</tr>
+<tr>
+<th><b>Subtema</b></th>
+</tr>
+<tr>
+<td>5.3 Fase de producción</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Resultado de aprendizaje de la sesión</b></th>
+</tr>
+<tr>
+<td>Desarrolla la fase de producción de un evento masivo.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Competencias por desarrollar del alumno</b></th>
+</tr>
+<tr>
+<td>Planifica y desarrolla la logística de un evento masivo en todas sus fases.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Estrategias de enseñanza/ Planteamientos didácticos</b></th>
+</tr>
+<tr>
+<td>Taller</td>
+</tr>
+<tr>
+<th><b>Actividades de aprendizaje y productos a obtener(ADA)</b></th>
+</tr>
+<tr>
+<td>Diseño de la operación del evento: áreas técnicas, requerimientos de recinto y coordinación entre comités. Trabajo preparatorio de la ADA 10.</td>
+</tr>
+<tr>
+<th><b>Herramientas de apoyo a utilizar</b></th>
+</tr>
+<tr>
+<td>Presentación en Genially, plantillas de trabajo, hoja de cálculo y Brightspace.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Evaluación del aprendizaje</b></th>
+</tr>
+<tr>
+<td>No aplica ponderación. Observación del desempeño y la participación en clase.</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Tabla para la sesión 21 Fin-->
+<hr class="solid">
+<!-- Tabla para la sesión 22 Inicio-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/63d93a50df4b32068b651d83/63d93a50df4b3276a9651d85/1675189573446_A.png" width="100" height="100">
+<p></p>
+<h1>Sesión 22</h1>
+<p></p>
+</td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Fecha</b></th>
+</tr>
+<tr>
+<td>Jueves 22 de octubre de 2026</td>
+</tr>
+<tr>
+<th><b>Tema</b></th>
+</tr>
+<tr>
+<td>5. Planeación de un evento masivo</td>
+</tr>
+<tr>
+<th><b>Subtema</b></th>
+</tr>
+<tr>
+<td>5.1 a 5.3 Fases de planeación, ejecución y producción</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Resultado de aprendizaje de la sesión</b></th>
+</tr>
+<tr>
+<td>Integra las tres fases en un documento de planeación del evento.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Competencias por desarrollar del alumno</b></th>
+</tr>
+<tr>
+<td>Planifica y desarrolla la logística de un evento masivo en todas sus fases.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Estrategias de enseñanza/ Planteamientos didácticos</b></th>
+</tr>
+<tr>
+<td>Aprendizaje a base de problemas</td>
+</tr>
+<tr>
+<th><b>Actividades de aprendizaje y productos a obtener(ADA)</b></th>
+</tr>
+<tr>
+<td>ADA 10. Desarrollo de las fases de planeación, ejecución y producción aplicadas al evento del caso integrador, con responsables y entregables por fase.</td>
+</tr>
+<tr>
+<th><b>Herramientas de apoyo a utilizar</b></th>
+</tr>
+<tr>
+<td>Presentación en Genially, plantillas de trabajo, hoja de cálculo y Brightspace.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Evaluación del aprendizaje</b></th>
+</tr>
+<tr>
+<td>Evaluación de producto: ADA 10, con criterios a considerar señalados en las instrucciones. Integra el rubro de entregables y tareas del parcial (10%).</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Tabla para la sesión 22 Fin-->
+<hr class="solid">
+<!-- Tabla para la sesión 23 Inicio-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/63d93a50df4b32068b651d83/63d93a50df4b3276a9651d85/1675189573446_A.png" width="100" height="100">
+<p></p>
+<h1>Sesión 23</h1>
+<p></p>
+</td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Fecha</b></th>
+</tr>
+<tr>
+<td>Martes 27 de octubre de 2026</td>
+</tr>
+<tr>
+<th><b>Tema</b></th>
+</tr>
+<tr>
+<td>5. Planeación de un evento masivo</td>
+</tr>
+<tr>
+<th><b>Subtema</b></th>
+</tr>
+<tr>
+<td>5.4 Fase de retroalimentación<br>5.5 Desarrollo de rutas críticas</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Resultado de aprendizaje de la sesión</b></th>
+</tr>
+<tr>
+<td>Construye la ruta crítica del evento y define los mecanismos de evaluación posterior.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Competencias por desarrollar del alumno</b></th>
+</tr>
+<tr>
+<td>Planifica y desarrolla la logística de un evento masivo en todas sus fases.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Estrategias de enseñanza/ Planteamientos didácticos</b></th>
+</tr>
+<tr>
+<td>Taller</td>
+</tr>
+<tr>
+<th><b>Actividades de aprendizaje y productos a obtener(ADA)</b></th>
+</tr>
+<tr>
+<td>Construcción en clase de la ruta crítica con hitos y dependencias entre comités. Trabajo preparatorio de la ADA 11.</td>
+</tr>
+<tr>
+<th><b>Herramientas de apoyo a utilizar</b></th>
+</tr>
+<tr>
+<td>Presentación en Genially, plantillas de trabajo, hoja de cálculo y Brightspace.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Evaluación del aprendizaje</b></th>
+</tr>
+<tr>
+<td>No aplica ponderación. Observación del desempeño y la participación en clase.</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Tabla para la sesión 23 Fin-->
+<hr class="solid">
+<!-- Tabla para la sesión 24 Inicio-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/63d93a50df4b32068b651d83/63d93a50df4b3276a9651d85/1675189573446_A.png" width="100" height="100">
+<p></p>
+<h1>Sesión 24</h1>
+<p></p>
+</td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Fecha</b></th>
+</tr>
+<tr>
+<td>Jueves 29 de octubre de 2026</td>
+</tr>
+<tr>
+<th><b>Tema</b></th>
+</tr>
+<tr>
+<td>5. Planeación de un evento masivo</td>
+</tr>
+<tr>
+<th><b>Subtema</b></th>
+</tr>
+<tr>
+<td>5.6 Líder de proyecto (project manager)</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Resultado de aprendizaje de la sesión</b></th>
+</tr>
+<tr>
+<td>Define el rol del líder de proyecto y su relación con los comités organizadores.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Competencias por desarrollar del alumno</b></th>
+</tr>
+<tr>
+<td>Planifica y desarrolla la logística de un evento masivo en todas sus fases.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Estrategias de enseñanza/ Planteamientos didácticos</b></th>
+</tr>
+<tr>
+<td>Taller</td>
+</tr>
+<tr>
+<th><b>Actividades de aprendizaje y productos a obtener(ADA)</b></th>
+</tr>
+<tr>
+<td>ADA 11. Ruta crítica con hitos, fechas límite y responsables, más el instrumento de evaluación posterior del evento.</td>
+</tr>
+<tr>
+<th><b>Herramientas de apoyo a utilizar</b></th>
+</tr>
+<tr>
+<td>Presentación en Genially, plantillas de trabajo, hoja de cálculo y Brightspace.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Evaluación del aprendizaje</b></th>
+</tr>
+<tr>
+<td>Evaluación de producto: ADA 11, con criterios a considerar señalados en las instrucciones. Integra el rubro de entregables y tareas del parcial (10%).</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Tabla para la sesión 24 Fin-->
+<hr class="solid">
+<!-- Tabla para la sesión 25 Inicio-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/63d93a50df4b32068b651d83/63d93a50df4b3276a9651d85/1675189573446_A.png" width="100" height="100">
+<p></p>
+<h1>Sesión 25</h1>
+<p></p>
+</td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Fecha</b></th>
+</tr>
+<tr>
+<td>Martes 3 de noviembre de 2026</td>
+</tr>
+<tr>
+<th><b>Tema</b></th>
+</tr>
+<tr>
+<td>6. Plan de montaje</td>
+</tr>
+<tr>
+<th><b>Subtema</b></th>
+</tr>
+<tr>
+<td>6.1 Montaje<br>6.2 Mantenimiento</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Resultado de aprendizaje de la sesión</b></th>
+</tr>
+<tr>
+<td>Planea el montaje y el mantenimiento del evento conforme a las características del recinto.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Competencias por desarrollar del alumno</b></th>
+</tr>
+<tr>
+<td>Diseña y ejecuta el plan de montaje, mantenimiento y desmontaje de un evento.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Estrategias de enseñanza/ Planteamientos didácticos</b></th>
+</tr>
+<tr>
+<td>Exposición dialogada y taller</td>
+</tr>
+<tr>
+<th><b>Actividades de aprendizaje y productos a obtener(ADA)</b></th>
+</tr>
+<tr>
+<td>Análisis de accesos de carga, tiempos de montaje, personal técnico y mantenimiento durante la operación. Trabajo preparatorio de la ADA 12.</td>
+</tr>
+<tr>
+<th><b>Herramientas de apoyo a utilizar</b></th>
+</tr>
+<tr>
+<td>Presentación en Genially, plantillas de trabajo, hoja de cálculo y Brightspace.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Evaluación del aprendizaje</b></th>
+</tr>
+<tr>
+<td>No aplica ponderación. Observación del desempeño y la participación en clase.</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Tabla para la sesión 25 Fin-->
+<hr class="solid">
+<!-- Tabla para la sesión 26 Inicio-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/63d93a50df4b32068b651d83/63d93a50df4b3276a9651d85/1675189573446_A.png" width="100" height="100">
+<p></p>
+<h1>Sesión 26</h1>
+<p></p>
+</td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Fecha</b></th>
+</tr>
+<tr>
+<td>Jueves 5 de noviembre de 2026</td>
+</tr>
+<tr>
+<th><b>Tema</b></th>
+</tr>
+<tr>
+<td>6. Plan de montaje</td>
+</tr>
+<tr>
+<th><b>Subtema</b></th>
+</tr>
+<tr>
+<td>6.3 Desmontaje</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Resultado de aprendizaje de la sesión</b></th>
+</tr>
+<tr>
+<td>Elabora el plan de montaje, mantenimiento y desmontaje con cronograma y responsables.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Competencias por desarrollar del alumno</b></th>
+</tr>
+<tr>
+<td>Diseña y ejecuta el plan de montaje, mantenimiento y desmontaje de un evento.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Estrategias de enseñanza/ Planteamientos didácticos</b></th>
+</tr>
+<tr>
+<td>Taller</td>
+</tr>
+<tr>
+<th><b>Actividades de aprendizaje y productos a obtener(ADA)</b></th>
+</tr>
+<tr>
+<td>ADA 12. Plan de montaje y desmontaje con cronograma, accesos de carga, personal requerido y responsables por comité.</td>
+</tr>
+<tr>
+<th><b>Herramientas de apoyo a utilizar</b></th>
+</tr>
+<tr>
+<td>Presentación en Genially, plantillas de trabajo, hoja de cálculo y Brightspace.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Evaluación del aprendizaje</b></th>
+</tr>
+<tr>
+<td>Evaluación de producto: ADA 12, con criterios a considerar señalados en las instrucciones. Integra el rubro de entregables y tareas del parcial (10%).</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Tabla para la sesión 26 Fin-->
+<hr class="solid">
+<!-- Tabla para la sesión 27 Inicio-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/63d93a50df4b32068b651d83/63d93a50df4b3276a9651d85/1675189573446_A.png" width="100" height="100">
+<p></p>
+<h1>Sesión 27</h1>
+<p></p>
+</td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Fecha</b></th>
+</tr>
+<tr>
+<td>Martes 10 de noviembre de 2026</td>
+</tr>
+<tr>
+<th><b>Tema</b></th>
+</tr>
+<tr>
+<td>Evaluación del segundo parcial</td>
+</tr>
+<tr>
+<th><b>Subtema</b></th>
+</tr>
+<tr>
+<td>Unidades 3, 4, 5 y 6</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Resultado de aprendizaje de la sesión</b></th>
+</tr>
+<tr>
+<td>Demuestra el dominio de la logística verde, el protocolo, la planeación de eventos masivos y el plan de montaje.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Competencias por desarrollar del alumno</b></th>
+</tr>
+<tr>
+<td>Planifica y desarrolla la logística de un evento masivo en todas sus fases.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Estrategias de enseñanza/ Planteamientos didácticos</b></th>
+</tr>
+<tr>
+<td>Examen escrito</td>
+</tr>
+<tr>
+<th><b>Actividades de aprendizaje y productos a obtener(ADA)</b></th>
+</tr>
+<tr>
+<td>Aplicación del examen escrito del segundo parcial.</td>
+</tr>
+<tr>
+<th><b>Herramientas de apoyo a utilizar</b></th>
+</tr>
+<tr>
+<td>Examen en Brightspace.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Evaluación del aprendizaje</b></th>
+</tr>
+<tr>
+<td>Examen escrito: 20% de la calificación final. Con el rubro de entregables y tareas (10%) integra el 30% del segundo parcial.</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Tabla para la sesión 27 Fin-->
+<hr class="solid">
+<!-- Tabla para la sesión 28 Inicio-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/63d93a50df4b32068b651d83/63d93a50df4b3276a9651d85/1675189573446_A.png" width="100" height="100">
+<p></p>
+<h1>Sesión 28</h1>
+<p></p>
+</td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Fecha</b></th>
+</tr>
+<tr>
+<td>Jueves 12 de noviembre de 2026</td>
+</tr>
+<tr>
+<th><b>Tema</b></th>
+</tr>
+<tr>
+<td>7. Audiencias</td>
+</tr>
+<tr>
+<th><b>Subtema</b></th>
+</tr>
+<tr>
+<td>7.1 Mapa de públicos</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Resultado de aprendizaje de la sesión</b></th>
+</tr>
+<tr>
+<td>Construye el mapa de públicos del evento distinguiendo los roles de cada uno.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Competencias por desarrollar del alumno</b></th>
+</tr>
+<tr>
+<td>Analiza audiencias y entorno para orientar las decisiones del evento.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Estrategias de enseñanza/ Planteamientos didácticos</b></th>
+</tr>
+<tr>
+<td>Trabajo cooperativo o en equipo</td>
+</tr>
+<tr>
+<th><b>Actividades de aprendizaje y productos a obtener(ADA)</b></th>
+</tr>
+<tr>
+<td>Ejercicio de repaso en clase, sin ponderación: mapa de públicos por rol, quién paga, quién asiste, quién es protagonista y quién evalúa el evento.</td>
+</tr>
+<tr>
+<th><b>Herramientas de apoyo a utilizar</b></th>
+</tr>
+<tr>
+<td>Presentación en Genially, plantillas de trabajo, hoja de cálculo y Brightspace.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Evaluación del aprendizaje</b></th>
+</tr>
+<tr>
+<td>No aplica ponderación. Observación del desempeño y la participación en clase.</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Tabla para la sesión 28 Fin-->
+<hr class="solid">
+<!-- Tabla para la sesión 29 Inicio-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/63d93a50df4b32068b651d83/63d93a50df4b3276a9651d85/1675189573446_A.png" width="100" height="100">
+<p></p>
+<h1>Sesión 29</h1>
+<p></p>
+</td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Fecha</b></th>
+</tr>
+<tr>
+<td>Martes 17 de noviembre de 2026</td>
+</tr>
+<tr>
+<th><b>Tema</b></th>
+</tr>
+<tr>
+<td>7. Audiencias</td>
+</tr>
+<tr>
+<th><b>Subtema</b></th>
+</tr>
+<tr>
+<td>7.2 Análisis del entorno</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Resultado de aprendizaje de la sesión</b></th>
+</tr>
+<tr>
+<td>Analiza el entorno que condiciona la realización del evento.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Competencias por desarrollar del alumno</b></th>
+</tr>
+<tr>
+<td>Analiza audiencias y entorno para orientar las decisiones del evento.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Estrategias de enseñanza/ Planteamientos didácticos</b></th>
+</tr>
+<tr>
+<td>Resolución de casos</td>
+</tr>
+<tr>
+<th><b>Actividades de aprendizaje y productos a obtener(ADA)</b></th>
+</tr>
+<tr>
+<td>Ejercicio de repaso en clase, sin ponderación: análisis de factores del entorno (temporada, competencia, contexto local y normativo) aplicado a un caso.</td>
+</tr>
+<tr>
+<th><b>Herramientas de apoyo a utilizar</b></th>
+</tr>
+<tr>
+<td>Presentación en Genially, plantillas de trabajo, hoja de cálculo y Brightspace.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Evaluación del aprendizaje</b></th>
+</tr>
+<tr>
+<td>No aplica ponderación. Observación del desempeño y la participación en clase.</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Tabla para la sesión 29 Fin-->
+<hr class="solid">
+<!-- Tabla para la sesión 30 Inicio-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/63d93a50df4b32068b651d83/63d93a50df4b3276a9651d85/1675189573446_A.png" width="100" height="100">
+<p></p>
+<h1>Sesión 30</h1>
+<p></p>
+</td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Fecha</b></th>
+</tr>
+<tr>
+<td>Jueves 19 de noviembre de 2026</td>
+</tr>
+<tr>
+<th><b>Tema</b></th>
+</tr>
+<tr>
+<td>8. Costos</td>
+</tr>
+<tr>
+<th><b>Subtema</b></th>
+</tr>
+<tr>
+<td>8.1 Elementos de un presupuesto general para eventos masivos</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Resultado de aprendizaje de la sesión</b></th>
+</tr>
+<tr>
+<td>Integra el presupuesto general de un evento masivo identificando todas sus partidas.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Competencias por desarrollar del alumno</b></th>
+</tr>
+<tr>
+<td>Elabora el presupuesto y el plan comercial de un evento masivo.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Estrategias de enseñanza/ Planteamientos didácticos</b></th>
+</tr>
+<tr>
+<td>Aprendizaje a base de problemas</td>
+</tr>
+<tr>
+<th><b>Actividades de aprendizaje y productos a obtener(ADA)</b></th>
+</tr>
+<tr>
+<td>Ejercicio de repaso en clase, sin ponderación: presupuesto general del evento del caso integrador, desglosado por partida y comité. Lectura de apoyo: Montedeoca López (2024), capítulo 3, apartados 7 a 10, pp. 178-202, sobre condiciones técnicas y económicas del bien o servicio contratado y medios de cobro y pago.</td>
+</tr>
+<tr>
+<th><b>Herramientas de apoyo a utilizar</b></th>
+</tr>
+<tr>
+<td>Presentación en Genially, plantillas de trabajo, hoja de cálculo, Brightspace y Montedeoca López (2024) en eLibro: <a href="https://elibro.net/es/ereader/mayab/250589" target="_blank">elibro.net/es/ereader/mayab/250589</a></td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Evaluación del aprendizaje</b></th>
+</tr>
+<tr>
+<td>No aplica ponderación. Observación del desempeño y la participación en clase.</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Tabla para la sesión 30 Fin-->
+<hr class="solid">
+<!-- Tabla para la sesión 31 Inicio-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/63d93a50df4b32068b651d83/63d93a50df4b3276a9651d85/1675189573446_A.png" width="100" height="100">
+<p></p>
+<h1>Sesión 31</h1>
+<p></p>
+</td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Fecha</b></th>
+</tr>
+<tr>
+<td>Martes 24 de noviembre de 2026</td>
+</tr>
+<tr>
+<th><b>Tema</b></th>
+</tr>
+<tr>
+<td>8. Costos</td>
+</tr>
+<tr>
+<th><b>Subtema</b></th>
+</tr>
+<tr>
+<td>8.2 Plan de pagos<br>8.3 Plan comercial</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Resultado de aprendizaje de la sesión</b></th>
+</tr>
+<tr>
+<td>Diseña el plan de pagos a proveedores y el plan comercial de patrocinios e ingresos.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Competencias por desarrollar del alumno</b></th>
+</tr>
+<tr>
+<td>Elabora el presupuesto y el plan comercial de un evento masivo.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Estrategias de enseñanza/ Planteamientos didácticos</b></th>
+</tr>
+<tr>
+<td>Taller</td>
+</tr>
+<tr>
+<th><b>Actividades de aprendizaje y productos a obtener(ADA)</b></th>
+</tr>
+<tr>
+<td>Ejercicio de repaso en clase, sin ponderación: plan de pagos con calendario y plan comercial con paquetes de patrocinio y entregables de visibilidad.</td>
+</tr>
+<tr>
+<th><b>Herramientas de apoyo a utilizar</b></th>
+</tr>
+<tr>
+<td>Presentación en Genially, plantillas de trabajo, hoja de cálculo y Brightspace.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Evaluación del aprendizaje</b></th>
+</tr>
+<tr>
+<td>No aplica ponderación. Observación del desempeño y la participación en clase.</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Tabla para la sesión 31 Fin-->
+<hr class="solid">
+<!-- Tabla para la sesión 32 Inicio-->
+<table style="width: 100%;">
+<tbody>
+<tr>
+<th style="width: 10%;"></th>
+<th></th>
+</tr>
+<tr>
+<td><img src="https://images.chamaileon.io/63d93a50df4b32068b651d83/63d93a50df4b3276a9651d85/1675189573446_A.png" width="100" height="100">
+<p></p>
+<h1>Sesión 32</h1>
+<p></p>
+</td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td>
+<table>
+<tbody>
+<tr>
+<th><b>Fecha</b></th>
+</tr>
+<tr>
+<td>Jueves 26 de noviembre de 2026</td>
+</tr>
+<tr>
+<th><b>Tema</b></th>
+</tr>
+<tr>
+<td>Integración del curso</td>
+</tr>
+<tr>
+<th><b>Subtema</b></th>
+</tr>
+<tr>
+<td>Unidades 1 a 8</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Resultado de aprendizaje de la sesión</b></th>
+</tr>
+<tr>
+<td>Integra los contenidos del curso en la resolución de casos de producción de eventos.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Competencias por desarrollar del alumno</b></th>
+</tr>
+<tr>
+<td>Integra los contenidos del curso en la solución de casos de producción de eventos.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Estrategias de enseñanza/ Planteamientos didácticos</b></th>
+</tr>
+<tr>
+<td>Trabajo cooperativo o en equipo</td>
+</tr>
+<tr>
+<th><b>Actividades de aprendizaje y productos a obtener(ADA)</b></th>
+</tr>
+<tr>
+<td>Repaso integrador y resolución de casos que articulan clasificación, comités, coordinación logística, logística verde, protocolo, planeación, montaje, audiencias y costos. Sin ponderación. Última sesión del curso.</td>
+</tr>
+<tr>
+<th><b>Herramientas de apoyo a utilizar</b></th>
+</tr>
+<tr>
+<td>Presentación en Genially, casos impresos, tiempos específicos, pantalla y Brightspace.</td>
+</tr>
+<tr></tr>
+<tr>
+<th><b>Evaluación del aprendizaje</b></th>
+</tr>
+<tr>
+<td>No aplica ponderación. Preparación para el examen ordinario del martes 1 de diciembre (40%).</td>
+</tr>
+<tr></tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Tabla para la sesión 32 Fin--></div>
+<!-- final pegado 3 --></div>
+</div>
+</div>
+</div>
+<!-- aqui se ve el acordion como el boton que puso selene -->
+<div class="col-12"></div>
+<!-- esto le da el formato -->
+<p>
+<script src="/shared/HTML-Template-Library/HTML Mayab/01 - Content Templates/../_assets/thirdpartylib/jquery/jquery-3.3.1.slim.min.js"></script>
+<script src="/shared/HTML-Template-Library/HTML Mayab/01 - Content Templates/../_assets/thirdpartylib/popper-js/popper.min.js"></script>
+<script src="/shared/HTML-Template-Library/HTML Mayab/01 - Content Templates/../_assets/thirdpartylib/bootstrap-4.3.1/js/bootstrap.min.js"></script>
+</p>
+<!-- Template JavaScript -->
+<p>
+<script src="/shared/HTML-Template-Library/HTML Mayab/01 - Content Templates/../_assets/js/scripts.min.js"></script>
+<script src="/shared/HTML-Template-Library/HTML Mayab/01 - Content Templates/../_assets/js/timers.js"></script>
+</p>
+<!-- esto le da el formato --></body></html>
